@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">FancyScreen</string>
+    <string name="extension">2253</string>
+    <string name="department">Design</string>
+    <string name="supervisor">Gail Davers</string>
+    <string name="email">email</string>
+    <string name="extensionText">extension</string>
 </resources>
