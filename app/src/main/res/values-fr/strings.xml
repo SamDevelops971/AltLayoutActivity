@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ÉcranFantaisie</string>
+    <string name="name">Michelle Townsend</string>
+    <string name="extension">2253</string>
+    <string name="department">Conception</string>
+    <string name="supervisor">Gail Davers</string>
+    <string name="emailLabel">E-mail</string>
+    <string name="email">mt@ourcompany.com</string>
+    <string name="extensionText">L\'extension</string>
+    <string name="departmentText">Département</string>
+    <string name="supervisorText">Superviseuse</string>
+    <string name="drText">Rapports directs</string>
+
+</resources>

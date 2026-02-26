@@ -1,8 +1,15 @@
 <resources>
     <string name="app_name">FancyScreen</string>
+    <string name="name">Michelle Townsend</string>
     <string name="extension">2253</string>
     <string name="department">Design</string>
     <string name="supervisor">Gail Davers</string>
-    <string name="email">email</string>
-    <string name="extensionText">extension</string>
+    <string name="emailLabel">email</string>
+    <string name="email">mt@ourcompany.com</string>
+    <string name="extensionText">Extension</string>
+    <string name="departmentText">Department</string>
+    <string name="supervisorText">Supervisor</string>
+    <string name="drText">Direct Reports</string>
+
+
 </resources>
